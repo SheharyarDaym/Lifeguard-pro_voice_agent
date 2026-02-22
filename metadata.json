@@ -1,0 +1,7 @@
+{
+  "name": "Lifeguard-Pro - AI Front Desk",
+  "description": "Voice AI assistant for Lifeguard-Pro certification and training.",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}
